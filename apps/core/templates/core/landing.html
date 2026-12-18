@@ -2,20 +2,21 @@
 
 <body class="bg-background font-principal text-content-primary">
     <header class="border-b border-content-border bg-background shadow-sm">
-        <div class="mx-auto flex w-full max-w-7xl items-center px-4 py-5 sm:px-6 lg:px-8">
+        <div class="mx-auto flex w-full max-w-7xl items-center px-4 py-5 sm:px-6 lg:px-8 2xl:max-w-[90rem]">
             <a class="text-xl font-semibold text-secondary md:text-2xl" href="{% url 'core:landing' %}">Escala Fácil</a>
         </div>
     </header>
 
-    <main class="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 md:py-16 lg:px-8 lg:py-24">
-        <section id="hero" aria-labelledby="hero-title" class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+    <main>
+        <div class="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 md:py-16 lg:px-8 lg:py-24 2xl:max-w-[90rem]">
+        <section id="hero" aria-labelledby="hero-title" class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16 2xl:gap-20">
             <div class="flex flex-col items-start gap-5">
                 <p class="flex max-w-fit items-center gap-2 rounded-full bg-content-border px-3 py-1 text-sm text-secondary">
                     <span aria-hidden="true" class="h-2 w-2 rounded-full bg-sucess"></span>
                     Feito para paróquias reais
                 </p>
 
-                <h1 id="hero-title" class="text-4xl font-semibold leading-tight sm:text-5xl xl:text-6xl">
+                <h1 id="hero-title" class="text-3xl font-semibold leading-tight sm:text-4xl md:text-5xl xl:text-6xl">
                     Chega de organizar escala <span class="text-primary">pelo WhatsApp</span>
                 </h1>
 
@@ -24,14 +25,14 @@
                 </p>
 
                 <div class="flex w-full flex-col items-start gap-2 sm:w-auto">
-                    <a class="flex w-full justify-center rounded-lg bg-primary px-8 py-3 text-center text-lg font-semibold text-white transition hover:bg-danger focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-auto" href="{% url 'account_signup' %}">
+                    <a class="flex w-full justify-center rounded-lg bg-primary px-8 py-3 text-center text-lg font-semibold text-white transition hover:bg-danger focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-auto" href="#">
                         Criar conta
                     </a>
                     <p class="text-sm text-content-secondary">Login rápido, fácil e prático!</p>
                 </div>
             </div>
 
-            <aside aria-label="Prévia de uma escala" class="mx-auto w-full max-w-lg rotate-2 rounded-lg border border-secondary bg-surface p-4 shadow-lg sm:p-6 lg:mx-0 lg:justify-self-end">
+            <aside aria-label="Prévia de uma escala" class="mx-auto w-full max-w-lg rotate-2 rounded-lg border border-secondary bg-surface p-4 shadow-lg sm:p-6 lg:mx-0 lg:justify-self-end xl:max-w-xl">
                 <article aria-labelledby="schedule-preview-title">
                     <h2 id="schedule-preview-title" class="mb-4 text-lg font-semibold text-content-primary">Escalas recentes</h2>
 
@@ -124,9 +125,9 @@
                 </article>
             </div>
         </section>
-    </main>
+        </div>
 
-    <section id="quote" aria-label="Depoimento" class="mt-12 bg-secondary py-8 md:mt-16 sm:py-10">
+    <section id="quote" aria-label="Depoimento" class="mt-12 bg-secondary py-8 sm:py-10 md:mt-16">
         <figure class="mx-auto flex max-w-3xl flex-col items-center gap-4 px-6 text-center sm:px-10">
             <span aria-hidden="true" class="font-principal text-7xl font-bold leading-none text-primary sm:text-8xl">"</span>
             <blockquote class="text-base text-white md:text-lg">
@@ -134,7 +135,7 @@
             </blockquote>
             <figcaption class="flex items-center gap-3">
                 <span aria-hidden="true" class="flex h-8 w-8 items-center justify-center rounded-full bg-white">
-                    <i class="fa-solid fa-user text-secondary"></i>
+                    <i aria-hidden="true" class="fa-solid fa-user text-secondary"></i>
                 </span>
                 <span class="flex flex-col text-left">
                     <span class="text-white">Nome</span>
@@ -143,5 +144,15 @@
             </figcaption>
         </figure>
     </section>
+
+        <section id="cta" aria-labelledby="cta-title" class="mx-auto flex w-full max-w-7xl flex-col items-center gap-3 px-4 py-12 text-center sm:px-6 md:py-16 lg:px-8 lg:py-20 2xl:max-w-[90rem]">
+            <h2 id="cta-title" class="text-2xl font-semibold text-content-primary sm:text-3xl">Pronto para organizar sua escala?</h2>
+            <p class="text-base text-content-secondary">Crie sua conta e comece agora.</p>
+
+            <a class="mt-2 flex w-full justify-center rounded-lg bg-primary px-8 py-3 text-center text-lg font-semibold text-white transition hover:bg-danger focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-auto" href="#">
+                Criar conta
+            </a>
+        </section>
+    </main>
 </body>
 </html>
