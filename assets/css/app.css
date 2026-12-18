@@ -1,4 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&display=swap');
 @import "tailwindcss";
 
 @source "../../apps/**/templates/**/*.html";
 @source "../../templates/**/*.html";
+
+
+@theme {
+    --color-primary: #C2211E;
+    --color-secondary: #053222;
+    --color-background: #F5F4F0;
+    --color-surface: #fff;
+    --color-content-primary: #252222;
+    --color-content-secondary: #6B6363;
+    --color-sucess: #2BA84A;
+    --color-warning: #E2B014;
+    --color-danger: #B01E1B;
+    --color-content-border: #aeb5c1;
+
+    --font-principal: "Mozilla Text", sans-serif;
+}
