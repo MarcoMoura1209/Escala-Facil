@@ -2,20 +2,20 @@
 
 <body class="bg-background font-principal text-content-primary">
     <header class="border-b border-content-border bg-background shadow-sm">
-        <div class="mx-auto flex w-full max-w-7xl items-center px-5 py-5 md:px-8">
+        <div class="mx-auto flex w-full max-w-7xl items-center px-4 py-5 sm:px-6 lg:px-8">
             <a class="text-xl font-semibold text-secondary md:text-2xl" href="{% url 'core:landing' %}">Escala Fácil</a>
         </div>
     </header>
 
-    <main class="mx-auto w-full max-w-7xl px-5 py-12 md:px-8 md:py-16 lg:py-24">
+    <main class="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 md:py-16 lg:px-8 lg:py-24">
         <section id="hero" aria-labelledby="hero-title" class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div class="flex flex-col items-start gap-5">
-                <p class="flex max-w-fit items-center gap-2 rounded-full bg-content-border px-3 py-1 text-sm text-secondary md:text-base">
+                <p class="flex max-w-fit items-center gap-2 rounded-full bg-content-border px-3 py-1 text-sm text-secondary">
                     <span aria-hidden="true" class="h-2 w-2 rounded-full bg-sucess"></span>
                     Feito para paróquias reais
                 </p>
 
-                <h1 id="hero-title" class="text-4xl font-semibold leading-tight md:text-5xl xl:text-6xl">
+                <h1 id="hero-title" class="text-4xl font-semibold leading-tight sm:text-5xl xl:text-6xl">
                     Chega de organizar escala <span class="text-primary">pelo WhatsApp</span>
                 </h1>
 
@@ -31,7 +31,7 @@
                 </div>
             </div>
 
-            <aside aria-label="Prévia de uma escala" class="mx-auto w-full max-w-lg rotate-2 rounded-lg border border-secondary bg-surface p-4 shadow-lg  sm:p-6 lg:mx-0 lg:justify-self-end">
+            <aside aria-label="Prévia de uma escala" class="mx-auto w-full max-w-lg rotate-2 rounded-lg border border-secondary bg-surface p-4 shadow-lg sm:p-6 lg:mx-0 lg:justify-self-end">
                 <article aria-labelledby="schedule-preview-title">
                     <h2 id="schedule-preview-title" class="mb-4 text-lg font-semibold text-content-primary">Escalas recentes</h2>
 
@@ -63,10 +63,10 @@
             </aside>
         </section>
 
-        <section id="funcionalidades" aria-labelledby="features-title" class="mt-20 ">
-            <div class="flex flex-col items-center gap-2 text-center md:mt-28 lg:mt-32">
+        <section id="funcionalidades" aria-labelledby="features-title" class="mt-20 md:mt-28 lg:mt-32">
+            <div class="flex flex-col items-center gap-2 text-center">
                 <p class="text-sm font-medium text-primary">FUNCIONALIDADES</p>
-                <h2 id="features-title" class="text-xl font-semibold text-content-primary md:text-2xl">
+                <h2 id="features-title" class="text-xl font-semibold text-content-primary sm:text-2xl">
                     Tudo que o coordenador precisa em um só lugar
                 </h2>
                 <p class="max-w-2xl text-sm text-content-secondary md:text-base">
@@ -74,75 +74,74 @@
                 </p>
             </div>
 
-            <div id="container-cards" class="flex flex-col gap-4">
-
-                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
-                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
-                        <i class="fa-solid fa-calendar-week" style="color: #ffffff;"></i>
+            <div id="container-cards" class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <article class="flex flex-col gap-2 rounded-lg bg-background p-4 shadow-lg">
+                    <div class="flex max-w-fit items-center justify-center rounded-sm bg-secondary p-2">
+                        <i aria-hidden="true" class="fa-solid fa-calendar-week text-white"></i>
                     </div>
-                    <h3 class="text-content-primary text-lg font-semibold">Geração automática de escala</h3>
-                    <p class="text-content-secondary text-sm">Defina o período e os eventos: o sistema monta a escala sozinho, priorizando quem está há mais tempo sem servir.</p>
-                </div>
+                    <h3 class="text-lg font-semibold text-content-primary">Geração automática de escala</h3>
+                    <p class="text-sm text-content-secondary">Defina o período e os eventos: o sistema monta a escala sozinho, priorizando quem está há mais tempo sem servir.</p>
+                </article>
 
-                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
-                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
-                        <i class="fa-solid fa-x" style="color: #ffffff;"></i>
+                <article class="flex flex-col gap-2 rounded-lg bg-background p-4 shadow-lg">
+                    <div class="flex max-w-fit items-center justify-center rounded-sm bg-secondary p-2">
+                        <i aria-hidden="true" class="fa-solid fa-x text-white"></i>
                     </div>
-                    <h3 class="text-content-primary text-lg font-semibold">Indisponibilidades</h3>
-                    <p class="text-content-secondary text-sm">Cada membro informa quando não pode servir, e o sistema já leva isso em conta na hora de montar a escala.</p>
-                </div>
+                    <h3 class="text-lg font-semibold text-content-primary">Indisponibilidades</h3>
+                    <p class="text-sm text-content-secondary">Cada membro informa quando não pode servir, e o sistema já leva isso em conta na hora de montar a escala.</p>
+                </article>
 
-                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
-                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
-                        <i class="fa-solid fa-calendar-check" style="color: #ffffff;"></i>
+                <article class="flex flex-col gap-2 rounded-lg bg-background p-4 shadow-lg">
+                    <div class="flex max-w-fit items-center justify-center rounded-sm bg-secondary p-2">
+                        <i aria-hidden="true" class="fa-solid fa-calendar-check text-white"></i>
                     </div>
-                    <h3 class="text-content-primary text-lg font-semibold">Distribuição justa</h3>
-                    <p class="text-content-secondary text-sm">Ninguém sobrecarregado: as funções são balanceadas automaticamente entre todos os membros disponíveis.</p>
-                </div>
+                    <h3 class="text-lg font-semibold text-content-primary">Distribuição justa</h3>
+                    <p class="text-sm text-content-secondary">Ninguém sobrecarregado: as funções são balanceadas automaticamente entre todos os membros disponíveis.</p>
+                </article>
 
-                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
-                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
-                        <i class="fa-solid fa-comment" style="color: #ffffff;"></i>
+                <article class="flex flex-col gap-2 rounded-lg bg-background p-4 shadow-lg">
+                    <div class="flex max-w-fit items-center justify-center rounded-sm bg-secondary p-2">
+                        <i aria-hidden="true" class="fa-solid fa-comment text-white"></i>
                     </div>
-                    <h3 class="text-content-primary font-semibold text-lg">Texto pronto para WhatsApp</h3>
-                    <p class="text-content-secondary text-sm">Um clique e a escala vira uma mensagem formatada, pronta para colar direto no grupo do ministério.</p>
-                </div>
+                    <h3 class="text-lg font-semibold text-content-primary">Texto pronto para WhatsApp</h3>
+                    <p class="text-sm text-content-secondary">Um clique e a escala vira uma mensagem formatada, pronta para colar direto no grupo do ministério.</p>
+                </article>
 
-                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
-                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
-                        <i class="fa-solid fa-globe" style="color: #ffffff;"></i>
+                <article class="flex flex-col gap-2 rounded-lg bg-background p-4 shadow-lg">
+                    <div class="flex max-w-fit items-center justify-center rounded-sm bg-secondary p-2">
+                        <i aria-hidden="true" class="fa-solid fa-globe text-white"></i>
                     </div>
-                    <h3 class="text-content-primary font-semibold text-lg">Link público de visualização</h3>
-                    <p class="text-content-secondary text-sm">Compartilhe um link para que qualquer membro veja a escala publicada, sem precisar fazer login.</p>
-                </div>
+                    <h3 class="text-lg font-semibold text-content-primary">Link público de visualização</h3>
+                    <p class="text-sm text-content-secondary">Compartilhe um link para que qualquer membro veja a escala publicada, sem precisar fazer login.</p>
+                </article>
 
-                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
-                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
-                        <i class="fa-solid fa-file" style="color: #ffffff;"></i>
+                <article class="flex flex-col gap-2 rounded-lg bg-background p-4 shadow-lg">
+                    <div class="flex max-w-fit items-center justify-center rounded-sm bg-secondary p-2">
+                        <i aria-hidden="true" class="fa-solid fa-file text-white"></i>
                     </div>
-                    <h3 class="text-content-primary font-semibold text-lg">Exportação em PDF</h3>
-                    <p class="text-content-secondary text-sm">Gere um PDF pronto para imprimir ou compartilhar, com todas as funções e horários organizados.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="quote" class="bg-secondary mt-8">
-            <div class="flex flex-col gap-2 items-center p-6">
-                <span class="text-primary text-7xl font-bold">"</span>
-
-                <p class="text-white text-base text-center">[Placeholder — citação de coordenador ou membro da paróquia piloto sobre como o Pastoral mudou a organização da escala do ministério.]</p>
-
-                <div class="flex gap-2 items-center">
-                    <div class="bg-white rounded-full w-8 h-8 flex items-center justify-center">
-                        <i class="fa-solid fa-user" style="color: #053222;"></i>
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="text-white">Nome</span>
-                        <span class="text-content-secondary text-sm">Função na paróquia</span>
-                    </div>
-                </div>
+                    <h3 class="text-lg font-semibold text-content-primary">Exportação em PDF</h3>
+                    <p class="text-sm text-content-secondary">Gere um PDF pronto para imprimir ou compartilhar, com todas as funções e horários organizados.</p>
+                </article>
             </div>
         </section>
     </main>
+
+    <section id="quote" aria-label="Depoimento" class="mt-12 bg-secondary py-8 md:mt-16 sm:py-10">
+        <figure class="mx-auto flex max-w-3xl flex-col items-center gap-4 px-6 text-center sm:px-10">
+            <span aria-hidden="true" class="font-principal text-7xl font-bold leading-none text-primary sm:text-8xl">"</span>
+            <blockquote class="text-base text-white md:text-lg">
+                [Placeholder — citação de coordenador ou membro da paróquia piloto sobre como o Pastoral mudou a organização da escala do ministério.]
+            </blockquote>
+            <figcaption class="flex items-center gap-3">
+                <span aria-hidden="true" class="flex h-8 w-8 items-center justify-center rounded-full bg-white">
+                    <i class="fa-solid fa-user text-secondary"></i>
+                </span>
+                <span class="flex flex-col text-left">
+                    <span class="text-white">Nome</span>
+                    <span class="text-sm text-content-border">Função na paróquia</span>
+                </span>
+            </figcaption>
+        </figure>
+    </section>
 </body>
 </html>
