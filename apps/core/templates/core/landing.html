@@ -1,6 +1,77 @@
 {% include "partials/head.html" %}
 
-<body>
-    
+<body class="bg-background font-principal text-content-primary">
+    <header class="border-b border-content-border bg-background shadow-sm">
+        <div class="mx-auto flex w-full max-w-7xl items-center px-5 py-5 md:px-8">
+            <a class="text-xl font-semibold text-secondary md:text-2xl" href="{% url 'core:landing' %}">Escala Fácil</a>
+        </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-7xl px-5 py-12 md:px-8 md:py-16 lg:py-24">
+        <section id="hero" aria-labelledby="hero-title" class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+            <div class="flex flex-col items-start gap-5">
+                <p class="flex max-w-fit items-center gap-2 rounded-full bg-content-border px-3 py-1 text-sm text-secondary md:text-base">
+                    <span aria-hidden="true" class="h-2 w-2 rounded-full bg-sucess"></span>
+                    Feito para paróquias reais
+                </p>
+
+                <h1 id="hero-title" class="text-4xl font-semibold leading-tight md:text-5xl xl:text-6xl">
+                    Chega de organizar escala <span class="text-primary">pelo WhatsApp</span>
+                </h1>
+
+                <p class="max-w-xl text-base leading-relaxed text-content-secondary md:text-lg">
+                    O Escala Fácil organiza a escala do seu ministério em minutos: gera automaticamente, respeita as indisponibilidades de cada membro e distribui as funções de forma justa.
+                </p>
+
+                <div class="flex w-full flex-col items-start gap-2 sm:w-auto">
+                    <a class="flex w-full justify-center rounded-lg bg-primary px-8 py-3 text-center text-lg font-semibold text-white transition hover:bg-danger focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-auto" href="{% url 'account_signup' %}">
+                        Criar conta
+                    </a>
+                    <p class="text-sm text-content-secondary">Login rápido, fácil e prático!</p>
+                </div>
+            </div>
+
+            <aside aria-label="Prévia de uma escala" class="mx-auto w-full max-w-lg rotate-2 rounded-lg border border-secondary bg-surface p-4 shadow-lg sm:p-6 lg:mx-0 lg:justify-self-end">
+                <article aria-labelledby="schedule-preview-title">
+                    <h2 id="schedule-preview-title" class="mb-4 text-lg font-semibold text-content-primary">Escalas recentes</h2>
+
+                    <section aria-labelledby="schedule-title" class="flex flex-col gap-4 rounded-lg bg-primary p-4">
+                        <h3 id="schedule-title" class="text-base font-medium text-white">Cerco de Jericó</h3>
+                        <div class="flex flex-col gap-2 sm:flex-row">
+                            <p class="w-full rounded-sm bg-sucess p-2 text-center text-sm text-white">Concluído</p>
+                            <p class="w-full rounded-sm bg-surface p-2 text-center text-sm text-content-primary">13/07 - 18/07</p>
+                        </div>
+                    </section>
+
+                    <ul class="flex flex-col gap-4 p-4">
+                        <li class="flex items-center gap-4">
+                            <span aria-hidden="true" class="h-12 w-12 shrink-0 rounded-full bg-secondary"></span>
+                            <div>
+                                <h3 class="text-lg text-content-primary">João Pedro</h3>
+                                <p class="text-sm text-content-secondary">Turíbulo · Missa das 19h</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span aria-hidden="true" class="h-12 w-12 shrink-0 rounded-full bg-secondary"></span>
+                            <div>
+                                <h3 class="text-lg text-content-primary">Ana Luiza</h3>
+                                <p class="text-sm text-content-secondary">Turíbulo · Missa das 7h</p>
+                            </div>
+                        </li>
+                    </ul>
+                </article>
+            </aside>
+        </section>
+
+        <section id="funcionalidades" aria-labelledby="features-title" class="mt-20 flex flex-col items-center gap-2 text-center md:mt-28 lg:mt-32">
+            <p class="text-sm font-medium text-primary">FUNCIONALIDADES</p>
+            <h2 id="features-title" class="text-xl font-semibold text-content-primary md:text-2xl">
+                Tudo que o coordenador precisa em um só lugar
+            </h2>
+            <p class="max-w-2xl text-sm text-content-secondary md:text-base">
+                Pensado para o dia a dia de quem organiza escala de ministério — sem depender de planilha ou grupo de WhatsApp.
+            </p>
+        </section>
+    </main>
 </body>
 </html>
