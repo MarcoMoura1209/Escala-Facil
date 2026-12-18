@@ -31,7 +31,7 @@
                 </div>
             </div>
 
-            <aside aria-label="Prévia de uma escala" class="mx-auto w-full max-w-lg rotate-2 rounded-lg border border-secondary bg-surface p-4 shadow-lg sm:p-6 lg:mx-0 lg:justify-self-end">
+            <aside aria-label="Prévia de uma escala" class="mx-auto w-full max-w-lg rotate-2 rounded-lg border border-secondary bg-surface p-4 shadow-lg  sm:p-6 lg:mx-0 lg:justify-self-end">
                 <article aria-labelledby="schedule-preview-title">
                     <h2 id="schedule-preview-title" class="mb-4 text-lg font-semibold text-content-primary">Escalas recentes</h2>
 
@@ -63,14 +63,67 @@
             </aside>
         </section>
 
-        <section id="funcionalidades" aria-labelledby="features-title" class="mt-20 flex flex-col items-center gap-2 text-center md:mt-28 lg:mt-32">
-            <p class="text-sm font-medium text-primary">FUNCIONALIDADES</p>
-            <h2 id="features-title" class="text-xl font-semibold text-content-primary md:text-2xl">
-                Tudo que o coordenador precisa em um só lugar
-            </h2>
-            <p class="max-w-2xl text-sm text-content-secondary md:text-base">
-                Pensado para o dia a dia de quem organiza escala de ministério — sem depender de planilha ou grupo de WhatsApp.
-            </p>
+        <section id="funcionalidades" aria-labelledby="features-title" class="mt-20 ">
+            <div class="flex flex-col items-center gap-2 text-center md:mt-28 lg:mt-32">
+                <p class="text-sm font-medium text-primary">FUNCIONALIDADES</p>
+                <h2 id="features-title" class="text-xl font-semibold text-content-primary md:text-2xl">
+                    Tudo que o coordenador precisa em um só lugar
+                </h2>
+                <p class="max-w-2xl text-sm text-content-secondary md:text-base">
+                    Pensado para o dia a dia de quem organiza escala de ministério — sem depender de planilha ou grupo de WhatsApp.
+                </p>
+            </div>
+
+            <div id="container-cards" class="flex flex-col gap-4">
+
+                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
+                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
+                        <i class="fa-solid fa-calendar-week" style="color: #ffffff;"></i>
+                    </div>
+                    <h3 class="text-content-primary text-lg font-semibold">Geração automática de escala</h3>
+                    <p class="text-content-secondary text-sm">Defina o período e os eventos: o sistema monta a escala sozinho, priorizando quem está há mais tempo sem servir.</p>
+                </div>
+
+                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
+                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
+                        <i class="fa-solid fa-x" style="color: #ffffff;"></i>
+                    </div>
+                    <h3 class="text-content-primary text-lg font-semibold">Indisponibilidades</h3>
+                    <p class="text-content-secondary text-sm">Cada membro informa quando não pode servir, e o sistema já leva isso em conta na hora de montar a escala.</p>
+                </div>
+
+                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
+                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
+                        <i class="fa-solid fa-calendar-check" style="color: #ffffff;"></i>
+                    </div>
+                    <h3 class="text-content-primary text-lg font-semibold">Distribuição justa</h3>
+                    <p class="text-content-secondary text-sm">Ninguém sobrecarregado: as funções são balanceadas automaticamente entre todos os membros disponíveis.</p>
+                </div>
+
+                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
+                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
+                        <i class="fa-solid fa-comment" style="color: #ffffff;"></i>
+                    </div>
+                    <h3 class="text-content-primary font-semibold text-lg">Texto pronto para WhatsApp</h3>
+                    <p class="text-content-secondary text-sm">Um clique e a escala vira uma mensagem formatada, pronta para colar direto no grupo do ministério.</p>
+                </div>
+
+                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
+                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
+                        <i class="fa-solid fa-globe" style="color: #ffffff;"></i>
+                    </div>
+                    <h3 class="text-content-primary font-semibold text-lg">Link público de visualização</h3>
+                    <p class="text-content-secondary text-sm">Compartilhe um link para que qualquer membro veja a escala publicada, sem precisar fazer login.</p>
+                </div>
+
+                <div class="bg-background rounder-lg shadow-lg p-4 gap-2 flex flex-col">
+                    <div class="flex items-center justify-center bg-secondary p-2 max-w-fit rounded-sm">
+                        <i class="fa-solid fa-file" style="color: #ffffff;"></i>
+                    </div>
+                    <h3 class="text-content-primary font-semibold text-lg">Exportação em PDF</h3>
+                    <p class="text-content-secondary text-sm">Gere um PDF pronto para imprimir ou compartilhar, com todas as funções e horários organizados.</p>
+                </div>
+            </div>
         </section>
     </main>
 </body>
