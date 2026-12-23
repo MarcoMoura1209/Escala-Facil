@@ -2,6 +2,7 @@ from django.contrib.auth import get_user_model
 from django.db.models.deletion import ProtectedError
 from django.test import TestCase
 
+from apps.liturgy.models import Evento
 from apps.members.models import Indisponibilidade, Membro, Pastoral, TipoMembro
 
 
@@ -15,6 +16,12 @@ class MembersModelTests(TestCase):
         self.pastoral = Pastoral.objects.create(
             nome="Música",
             usuario=self.user,
+        )
+        self.evento = Evento.objects.create(
+            nome="Missa",
+            local="Igreja",
+            num_membros=2,
+            pastoral=self.pastoral,
         )
 
     def test_pastoral_string_and_user_relationship(self):
@@ -75,9 +82,12 @@ class MembersModelTests(TestCase):
             nome="Ana",
             pastoral=self.pastoral,
         )
-        indisponibilidade = Indisponibilidade.objects.create(membro=membro)
+        indisponibilidade = Indisponibilidade.objects.create(
+            membro=membro,
+            evento=self.evento,
+        )
 
-        self.assertEqual(str(indisponibilidade), "Ana")
+        self.assertEqual(str(indisponibilidade), "Ana - Missa")
         self.assertEqual(membro.indisponibilidades.get(), indisponibilidade)
 
     def test_deleting_pastoral_cascades_to_its_members_and_types(self):
@@ -89,7 +99,10 @@ class MembersModelTests(TestCase):
             nome="Ana",
             pastoral=self.pastoral,
         )
-        indisponibilidade = Indisponibilidade.objects.create(membro=membro)
+        indisponibilidade = Indisponibilidade.objects.create(
+            membro=membro,
+            evento=self.evento,
+        )
 
         self.pastoral.delete()
 
