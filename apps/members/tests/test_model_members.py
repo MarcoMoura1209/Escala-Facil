@@ -1,8 +1,9 @@
 from django.contrib.auth import get_user_model
+from django.db import IntegrityError
 from django.db.models.deletion import ProtectedError
 from django.test import TestCase
 
-from apps.liturgy.models import Evento
+from apps.liturgy.models import Evento, Funcao
 from apps.members.models import Indisponibilidade, Membro, Pastoral, TipoMembro
 
 
@@ -36,6 +37,20 @@ class MembersModelTests(TestCase):
 
         self.assertEqual(str(tipo_membro), "Cantor")
         self.assertEqual(self.pastoral.tipos_de_membros.get(), tipo_membro)
+
+    def test_tipo_membro_function_relationship(self):
+        tipo_membro = TipoMembro.objects.create(
+            nome="Cantor",
+            pastoral=self.pastoral,
+        )
+        funcao = Funcao.objects.create(
+            nome="Vocal",
+            pastoral=self.pastoral,
+        )
+        tipo_membro.funcao.add(funcao)
+
+        self.assertEqual(tipo_membro.funcao.get(), funcao)
+        self.assertEqual(funcao.tipos_de_membros.get(), tipo_membro)
 
     def test_membro_defaults_optional_type_and_timestamps(self):
         membro = Membro.objects.create(
@@ -89,6 +104,16 @@ class MembersModelTests(TestCase):
 
         self.assertEqual(str(indisponibilidade), "Ana - Missa")
         self.assertEqual(membro.indisponibilidades.get(), indisponibilidade)
+
+    def test_membro_cannot_have_duplicate_indisponibilidade_for_evento(self):
+        membro = Membro.objects.create(
+            nome="Ana",
+            pastoral=self.pastoral,
+        )
+        Indisponibilidade.objects.create(membro=membro, evento=self.evento)
+
+        with self.assertRaises(IntegrityError):
+            Indisponibilidade.objects.create(membro=membro, evento=self.evento)
 
     def test_deleting_pastoral_cascades_to_its_members_and_types(self):
         tipo_membro = TipoMembro.objects.create(
