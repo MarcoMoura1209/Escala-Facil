@@ -17,9 +17,13 @@ class Pastoral(models.Model):
 class TipoMembro(models.Model):
     nome = models.CharField(max_length=50)
     pastoral = models.ForeignKey(
-        Pastoral,
+        'members.Pastoral',
         on_delete=models.CASCADE,
-        related_name='tipos_de_membros'
+        related_name='tipos_de_membros',
+    )
+    funcao = models.ManyToManyField(
+        'liturgy.Funcao',
+        related_name='tipos_de_membros',
     )
 
     def __str__(self):
@@ -29,7 +33,7 @@ class TipoMembro(models.Model):
 class Membro(models.Model):
     nome = models.CharField(max_length=50)
     pastoral = models.ForeignKey(
-        Pastoral,
+        'members.Pastoral',
         on_delete=models.CASCADE,
         related_name='membros'
     )
@@ -52,10 +56,23 @@ class Membro(models.Model):
 
 class Indisponibilidade(models.Model):
     membro = models.ForeignKey(
-        Membro,
+        'Membro',
         on_delete=models.CASCADE,
         related_name='indisponibilidades'
     )
+    evento = models.ForeignKey(
+        'liturgy.Evento',
+        on_delete=models.CASCADE,
+        related_name='indisponibilidades',
+    )
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=['membro', 'evento'],
+                name='unique_indisponibilidade_membro_evento'
+            )
+        ]
 
     def __str__(self):
-        return f'{self.membro}'
+        return f'{self.membro} - {self.evento}'
