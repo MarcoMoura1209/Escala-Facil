@@ -9,6 +9,10 @@ class Funcao(models.Model):
         related_name='funcoes',
     )
 
+    class Meta:
+        verbose_name = 'Funcao'
+        verbose_name_plural = 'Funcoes'
+
     def __str__(self):
         return self.nome
 

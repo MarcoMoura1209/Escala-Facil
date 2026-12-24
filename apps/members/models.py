@@ -10,6 +10,10 @@ class Pastoral(models.Model):
         related_name='pastorais'
     )
 
+    class Meta:
+        verbose_name = 'Pastoral'
+        verbose_name_plural = 'Pastorais'
+
     def __str__(self):
         return self.nome
 
